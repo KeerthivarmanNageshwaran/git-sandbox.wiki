@@ -12,3 +12,6 @@ Something
 
 
 [[my internal link|internal-ref-test]]
+
+
+[[my internal link|New-Page#h2]]
