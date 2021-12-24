@@ -15,3 +15,4 @@ Something
 
 
 [[my internal link|New-Page#h2]]
+[[my internal link|New-Page#test]]
